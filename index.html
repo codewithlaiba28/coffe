@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cofee</title>
+    <link rel="stylesheet" href="./dist/output.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- header-section -->
+
+    <header class="bg-[#3b141c] text-white fixed w-full z-10">
+      <nav
+        class="text-[16px] px-[20px] py-[20px] flex justify-between items-center max-w-7xl mx-auto"
+      >
+        <h2
+          class="font-bold text-[32px] flex items-center hover:cursor-pointer"
+        >
+          <a href="#hero">☕ Coffee</a>
+        </h2>
+
+        <!-- Mobile menu button -->
+        <div class="md:hidden flex items-center">
+          <button
+            onclick="toggleMenu()"
+            class="text-2xl px-8"
+            aria-label="Toggle menu"
+          >
+            <ion-icon name="menu" id="menuIcon"></ion-icon>
+          </button>
+        </div>
+
+        <!-- Mobile-friendly navigation -->
+        <div
+          id="navLinks"
+          class="nav-links md:static absolute bg-[#3b141c] w-full left-0 md:w-auto md:py-0 py-4 md:pl-0 pl-7 top-16 hidden md:flex transition-all duration-300 ease-in-out"
+        >
+          <ul
+            class="flex md:flex-row flex-col md:items-center text-[17.92px] font-poppins gap-2"
+          >
+            <li
+              class="py-[10px] px-4 rounded-full hover:bg-[#F3961c] hover:text-[#3b141c] text-center"
+            >
+              <a href="#hero">Home</a>
+            </li>
+            <li
+              class="py-[10px] px-4 rounded-full hover:bg-[#F3961c] hover:text-[#3b141c] text-center"
+            >
+              <a href="#about">About</a>
+            </li>
+            <li
+              class="py-[10px] px-4 rounded-full hover:bg-[#F3961c] hover:text-[#3b141c] text-center"
+            >
+              <a href="#menu">Menu</a>
+            </li>
+            <li
+              class="py-[10px] px-4 rounded-full hover:bg-[#F3961c] hover:text-[#3b141c] text-center"
+            >
+              <a href="#testimonials">Testimonials</a>
+            </li>
+            <li
+              class="py-[10px] px-4 rounded-full hover:bg-[#F3961c] hover:text-[#3b141c] text-center"
+            >
+              <a href="#gallery">Gallery</a>
+            </li>
+            <li
+              class="py-[10px] px-4 rounded-full hover:bg-[#F3961c] hover:text-[#3b141c] text-center"
+            >
+              <a href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- hero-section -->
+      <section id="hero">
+        <main class="bg-[#3b141c] text-white min-h-screen">
+          <div
+            class="main-hero-section px-4 py-8 pt-[109px] flex flex-col-reverse md:flex-row justify-between max-w-7xl mx-auto items-center w-full"
+          >
+            <!-- Hero Text Section -->
+            <div class="main-hero text-center md:text-left">
+              <div class="hero-text font-poppins">
+                <div
+                  class="font-minivers text-3xl md:text-4xl font-extrabold text-[#f3961c]"
+                >
+                  Best Coffee
+                </div>
+                <div
+                  class="mt-3 text-2xl md:text-3xl font-semibold max-w-full md:max-w-[70%]"
+                >
+                  Make your day great with our special coffee!
+                </div>
+                <div
+                  class="mt-4 mb-6 text-base md:text-lg max-w-full md:max-w-[70%] font-normal"
+                >
+                  Welcome to our coffee paradise, where every bean tells a story
+                  and every cup sparks joy.
+                </div>
+                <div
+                  class="button text-[#3b141c] flex flex-col md:flex-row gap-4 justify-center md:justify-start"
+                >
+                  <button
+                    class="border-2 rounded-3xl border-transparent bg-[#f3961c] px-6 py-3 hover:border-white hover:text-white hover:bg-transparent"
+                  >
+                    Order Now
+                  </button>
+                  <a href="#contact">
+                    <button
+                      class="border-2 rounded-3xl px-6 py-3 text-white border-white hover:bg-[#f3961c] hover:text-[#3b141c] hover:border-transparent"
+                    >
+                      Contact Us
+                    </button></a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Image Section -->
+            <div
+              class="hero-image w-full md:w-[450px] lg:w-[500px] xl:w-[550px] h-auto mb-8 md:mb-0"
+            >
+              <img
+                src="coffee-hero-section.png"
+                alt="Hero Coffee Image"
+                class="w-full h-auto object-contain"
+              />
+            </div>
+          </div>
+        </main>
+      </section>
+      <!-- about-section -->
+      <section id="about">
+        <main
+          class="py-[120px] px-[20px] lg:px-[80px] flex flex-col lg:flex-row items-center lg:items-center justify-between gap-[50px] lg:gap-[100px] max-w-7xl mx-auto"
+        >
+          <!-- About Section Image -->
+          <div
+            class="about-section-image h-[300px] w-[300px] lg:h-[400px] lg:w-[400px] rounded-full overflow-hidden"
+          >
+            <img
+              src="about-image.jpg"
+              alt="About Image"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <!-- About Section Text -->
+          <div
+            class="about-section-text text-center max-w-full lg:max-w-[50%] font-poppins"
+          >
+            <!-- Heading -->
+
+            <div class="text-center">
+              <h2 class="font-bold text-3xl">ABOUT</h2>
+              <div
+                class="w-[85px] h-[5px] mt-[20px] bg-[#F3661c] rounded-xl mx-auto"
+              ></div>
+            </div>
+            <!-- Paragraph -->
+            <div
+              class="text mt-[30px] lg:mt-[50px] mb-[50px] text-base lg:text-lg"
+            >
+              <p>
+                At Coffee House in Berndorf, Germany, we pride ourselves on
+                being a go-to destination for coffee lovers and conversation
+                seekers alike. We're dedicated to providing an exceptional
+                coffee experience in a cozy and inviting atmosphere, where
+                guests can relax, unwind, and enjoy their time in comfort.
+              </p>
+            </div>
+
+            <!-- Social Icons -->
+            <div
+              class="font flex justify-center lg:justify-center gap-[20px] text-[#3b141c] text-2xl"
+            >
+              <i class="fa-brands fa-facebook hover:text-[#F3661c]"></i>
+              <i class="fa-brands fa-instagram hover:text-[#F3661c]"></i>
+              <i class="fa-brands fa-x-twitter hover:text-[#F3661c]"></i>
+            </div>
+          </div>
+        </main>
+      </section>
+      <!-- menu-section -->
+      <section id="menu">
+        <main class="bg-[#252525] text-white">
+          <div class="main-menu px-[20px] mx-[94px] pt-[50px] pb-[100px]">
+            <div class="menue flex flex-col items-center justify-center">
+              <div class="pt-[60px] pb-[100px] text-center">
+                <h2 class="font-bold text-3xl">OUR MENU</h2>
+                <div
+                  class="w-[85px] h-[5px] mt-[20px] bg-[#F3661c] rounded-xl mx-auto"
+                ></div>
+              </div>
+            </div>
+            <ul
+              class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-[150px] gap-y-[110px]"
+            >
+              <li
+                class="flex flex-col items-center gap-4 font-poppins text-center"
+              >
+                <img
+                  src="menu-images/hot-beverages.png"
+                  class="h-[257px] w-[257px] mb-3"
+                />
+                <h2 class="text-2xl font-semibold">Hot Beverages</h2>
+                <p class="text-lg">
+                  Wide range of Steaming hot coffee to make you fresh and light.
+                </p>
+              </li>
+              <li
+                class="flex flex-col items-center gap-4 font-poppins text-center"
+              >
+                <img
+                  src="menu-images/cold-beverages.png"
+                  class="h-[257px] w-[257px] mb-3"
+                />
+                <h2 class="text-2xl font-semibold">Cold Beverages</h2>
+                <p class="text-lg">
+                  Creamy and frothy cold coffee to make you cool.
+                </p>
+              </li>
+              <li
+                class="flex flex-col items-center gap-4 font-poppins text-center"
+              >
+                <img
+                  src="menu-images/refreshment.png"
+                  class="h-[257px] w-[257px] mb-3"
+                />
+                <h2 class="text-2xl font-semibold">Refreshment</h2>
+                <p class="text-lg">
+                  Fruit and icy refreshing drink to make feel refresh.
+                </p>
+              </li>
+              <li
+                class="flex flex-col items-center gap-4 font-poppins text-center"
+              >
+                <img
+                  src="menu-images/special-combo.png"
+                  class="h-[257px] w-[257px] mb-3"
+                />
+                <h2 class="text-2xl font-semibold">Special Combos</h2>
+                <p class="text-lg">
+                  Your favorite eating and drinking combations.
+                </p>
+              </li>
+              <li
+                class="flex flex-col items-center gap-4 font-poppins text-center"
+              >
+                <img
+                  src="menu-images/desserts.png"
+                  class="h-[257px] w-[257px] mb-3"
+                />
+                <h2 class="text-2xl font-semibold">Dessert</h2>
+                <p class="text-lg">
+                  Satiate your palate and take you on a culinary treat.
+                </p>
+              </li>
+              <li
+                class="flex flex-col items-center gap-4 font-poppins text-center"
+              >
+                <img
+                  src="menu-images/burger-frenchfries.png"
+                  class="h-[257px] w-[257px] mb-3"
+                />
+                <h2 class="text-2xl font-semibold">Burger & French Fries</h2>
+                <p class="text-lg">
+                  Quick bites to satisfy your small size hunger.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </main>
+      </section>
+
+      <!-- testimonial-section -->
+      <section id="testimonials">
+        <main class="pt-[120px] pb-[100px] bg-[#faf4f5]">
+          <main
+            class="testimonials-section mx-4 sm:mx-8 md:mx-16 lg:mx-[109px] px-[20px]"
+          >
+            <div class="text-center mb-[120px]">
+              <h2 class="font-bold text-3xl">TESTIMONIALS</h2>
+              <div
+                class="w-[85px] h-[5px] mt-[20px] bg-[#F3661c] rounded-xl mx-auto"
+              ></div>
+            </div>
+
+            <!-- Swiper Section -->
+            <div class="swiper w-full flex justify-center items-center">
+              <!-- Additional required wrapper -->
+              <div class="swiper-wrapper flex justify-center">
+                <!-- Slides -->
+                <div class="swiper-slide flex justify-center items-center px-4">
+                  <div class="text-center mb-20 w-[280px]">
+                    <div class="flex justify-center mb-[40px]">
+                      <img
+                        src="Testinomial-images/user-1.jpg"
+                        class="w-[180px] h-[180px] rounded-full object-cover"
+                        alt="User 1"
+                      />
+                    </div>
+                    <h2 class="mb-[16px] text-2xl font-bold">Sarah Johnson</h2>
+                    <i
+                      >"Loved the French roast. Perfectly balanced and rich.
+                      Will order again!"</i
+                    >
+                  </div>
+                </div>
+                <div class="swiper-slide flex justify-center items-center px-4">
+                  <div class="text-center mb-20 w-[280px]">
+                    <div class="flex justify-center mb-[40px]">
+                      <img
+                        src="Testinomial-images/user-2.jpg"
+                        class="w-[180px] h-[180px] rounded-full object-cover"
+                        alt="User 2"
+                      />
+                    </div>
+                    <h2 class="mb-[16px] text-2xl font-bold">James Wilson</h2>
+                    <i
+                      >"Great expresso blend! Smooth and bold flavor. Fast
+                      shipping too!"</i
+                    >
+                  </div>
+                </div>
+                <div class="swiper-slide flex justify-center items-center px-4">
+                  <div class="text-center mb-20 w-[280px]">
+                    <div class="flex justify-center mb-[40px]">
+                      <img
+                        src="Testinomial-images/user-3.jpg"
+                        class="w-[180px] h-[180px] rounded-full object-cover"
+                        alt="User 3"
+                      />
+                    </div>
+                    <h2 class="mb-[16px] text-2xl font-bold">Michael Brown</h2>
+                    <i
+                      >"Fantastic mocha flavor. Fresh and aromatic. Quick
+                      shipping!"</i
+                    >
+                  </div>
+                </div>
+                <div class="swiper-slide flex justify-center items-center px-4">
+                  <div class="text-center mb-20 w-[280px]">
+                    <div class="flex justify-center mb-[40px]">
+                      <img
+                        src="Testinomial-images/user-4.jpg"
+                        class="w-[180px] h-[180px] rounded-full object-cover"
+                        alt="User 4"
+                      />
+                    </div>
+                    <h2 class="mb-[16px] text-2xl font-bold">Sarah Johnson</h2>
+                    <i
+                      >"Loved the French roast. Perfectly balanced and rich.
+                      Will order again!"</i
+                    >
+                  </div>
+                </div>
+                <div class="swiper-slide flex justify-center items-center px-4">
+                  <div class="text-center mb-20 w-[280px]">
+                    <div class="flex justify-center mb-[40px]">
+                      <img
+                        src="Testinomial-images/user-5.jpg"
+                        class="w-[180px] h-[180px] rounded-full object-cover"
+                        alt="User 5"
+                      />
+                    </div>
+                    <h2 class="mb-[16px] text-2xl font-bold">Sarah Johnson</h2>
+                    <i
+                      >"Loved the French roast. Perfectly balanced and rich.
+                      Will order again!"</i
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- If we need pagination -->
+              <div class="swiper-pagination"></div>
+
+              <!-- If we need navigation buttons -->
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+            </div>
+          </main>
+        </main>
+      </section>
+      <!-- gallery-section -->
+
+      <section id="gallery">
+        <main class="gallery pb-[100px]">
+          <div class="pt-[100px] pb-[100px] text-center">
+            <h2 class="font-bold text-3xl">GALLERY</h2>
+            <div
+              class="w-[85px] h-[5px] mt-[20px] bg-[#F3661c] rounded-xl mx-auto"
+            ></div>
+          </div>
+
+          <!-- Gallery Items -->
+          <div class="gallery-items flex justify-center">
+            <ul class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <li class="relative overflow-hidden">
+                <div
+                  class="gallery-img w-[380px] h-[260px] rounded-xl overflow-hidden mx-auto"
+                >
+                  <img
+                    src="gallery-images/gallery-1 (1).jpg"
+                    class="w-full h-full object-cover transition-transform duration-300 ease-in-out transform hover:scale-125 hover:cursor-zoom-in"
+                  />
+                </div>
+              </li>
+              <li class="relative overflow-hidden">
+                <div
+                  class="gallery-img w-[380px] h-[260px] rounded-xl overflow-hidden mx-auto"
+                >
+                  <img
+                    src="gallery-images/gallery-2.jpg"
+                    class="w-full h-full object-cover transition-transform duration-300 ease-in-out transform hover:scale-125 hover:cursor-zoom-in"
+                  />
+                </div>
+              </li>
+              <li class="relative overflow-hidden">
+                <div
+                  class="gallery-img w-[380px] h-[260px] rounded-xl overflow-hidden mx-auto"
+                >
+                  <img
+                    src="gallery-images/gallery-3.jpg"
+                    class="w-full h-full object-cover transition-transform duration-300 ease-in-out transform hover:scale-125 hover:cursor-zoom-in"
+                  />
+                </div>
+              </li>
+              <li class="relative overflow-hidden">
+                <div
+                  class="gallery-img w-[380px] h-[260px] rounded-xl overflow-hidden mx-auto"
+                >
+                  <img
+                    src="gallery-images/gallery-4.jpg"
+                    class="w-full h-full object-cover transition-transform duration-300 ease-in-out transform hover:scale-125 hover:cursor-zoom-in"
+                  />
+                </div>
+              </li>
+              <li class="relative overflow-hidden">
+                <div
+                  class="gallery-img w-[380px] h-[260px] rounded-xl overflow-hidden mx-auto"
+                >
+                  <img
+                    src="gallery-images/gallery-5.jpg"
+                    class="w-full h-full object-cover transition-transform duration-300 ease-in-out transform hover:scale-125 hover:cursor-zoom-in"
+                  />
+                </div>
+              </li>
+              <li class="relative overflow-hidden">
+                <div
+                  class="gallery-img w-[380px] h-[260px] rounded-xl overflow-hidden mx-auto"
+                >
+                  <img
+                    src="gallery-images/gallery-6.jpg"
+                    class="w-full h-full object-cover transition-transform duration-300 ease-in-out transform hover:scale-125 hover:cursor-zoom-in"
+                  />
+                </div>
+              </li>
+            </ul>
+          </div>
+        </main>
+      </section>
+
+      <!-- contact-section -->
+      <main>
+        <section
+          id="contact"
+          class="contact-section bg-[#faf4f5] pt-[50px] pb-[100px] px-4 sm:px-8 md:px-[50px] lg:px-[100px] xl:px-[150px]"
+        >
+          <div class="pt-[50px] pb-[50px] text-center">
+            <h2 class="font-bold text-2xl md:text-3xl">CONTACT US</h2>
+            <div
+              class="w-[60px] md:w-[85px] h-[5px] mt-[20px] bg-[#F3661c] rounded-xl mx-auto"
+            ></div>
+          </div>
+          <div
+            class="section-content flex flex-col-reverse lg:flex-row gap-[30px] lg:gap-[80px] items-start justify-between"
+          >
+            <!-- Contact Info -->
+            <ul class="w-full lg:w-[40%]">
+              <li
+                class="flex gap-[10px] md:gap-[20px] my-[15px] md:my-[20px] items-center"
+              >
+                <i class="fa-solid fa-location-crosshairs size-4"></i>
+                <p class="text-sm md:text-base">
+                  123 Campstive Avenue, Wilderness, CA 98765
+                </p>
+              </li>
+              <li
+                class="flex gap-[10px] md:gap-[20px] my-[15px] md:my-[20px] items-center"
+              >
+                <i class="fa-regular fa-envelope size-4"></i>
+                <p class="text-sm md:text-base">info@coffeeshopwebsite.com</p>
+              </li>
+              <li
+                class="flex gap-[10px] md:gap-[20px] my-[15px] md:my-[20px] items-center"
+              >
+                <i class="fa-solid fa-phone size-4"></i>
+                <p class="text-sm md:text-base">(123) 456-78909</p>
+              </li>
+              <li
+                class="flex gap-[10px] md:gap-[20px] my-[15px] md:my-[20px] items-center"
+              >
+                <i class="fa-regular fa-clock size-4"></i>
+                <p class="text-sm md:text-base">
+                  Monday - Friday: 9:00 AM - 5:00 PM
+                </p>
+              </li>
+              <li
+                class="flex gap-[10px] md:gap-[20px] my-[15px] md:my-[20px] items-center"
+              >
+                <i class="fa-regular fa-clock size-4"></i>
+                <p class="text-sm md:text-base">Saturday: 10:00 AM - 3:00 PM</p>
+              </li>
+              <li
+                class="flex gap-[10px] md:gap-[20px] my-[15px] md:my-[20px] items-center"
+              >
+                <i class="fa-regular fa-clock size-4"></i>
+                <p class="text-sm md:text-base">Sunday: Closed</p>
+              </li>
+              <li
+                class="flex gap-[10px] md:gap-[20px] my-[15px] md:my-[20px] items-center"
+              >
+                <i class="fa-solid fa-globe size-4"></i>
+                <p class="text-sm md:text-base">www.codewithlaiba.com</p>
+              </li>
+            </ul>
+            <!-- Contact Form -->
+            <form
+              action="#"
+              class="contact-form w-full max-w-[100%] px-4 lg:max-w-[50%]"
+            >
+              <!-- Name Input -->
+              <input
+                type="text"
+                placeholder="Your name"
+                class="form-input w-full h-[50px] bg-white border-[#cccccc] border rounded-md outline-none px-[12px] mb-[16px] focus:border-[#f3661c]"
+                required
+              />
+              <!-- Email Input -->
+              <input
+                type="email"
+                placeholder="Your email"
+                class="form-input w-full h-[50px] bg-white border-[#cccccc] border rounded-md outline-none px-[12px] mb-[16px] focus:border-[#f3661c]"
+                required
+              />
+              <!-- Message Textarea -->
+              <textarea
+                placeholder="Your message"
+                class="form-input w-full h-[100px] bg-white border-[#cccccc] border rounded-md outline-none p-[12px] mb-[16px] resize-y focus:border-[#f3661c]"
+                required
+              ></textarea>
+              <!-- Submit Button -->
+              <div
+                class="flex flex-col lg:flex-row items-start lg:items-center justify-start gap-4"
+              >
+                <button
+                  class="bg-[#3b141c] w-full lg:w-auto py-[12px] px-[26px] text-white text-center font-medium rounded-3xl mt-[10px] transition-all duration-300 ease-in-out hover:border-[#3b141c] hover:text-[#3b141c] hover:bg-transparent hover:border"
+                >
+                  Submit
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </main>
+
+    <footer class="bg-[#252525]">
+      <div
+        class="p-[20px] mx-auto text-white flex flex-col lg:flex-row items-center justify-between max-w-7xl"
+      >
+        <!-- Footer Text -->
+        <p class="font-poppins text-center lg:text-left">© 2024 Coffee Shop</p>
+
+        <!-- Social Links -->
+        <div
+          class="social-link-list flex justify-center gap-[20px] text-white text-2xl my-4 lg:my-0"
+        >
+          <a href="#" class="hover:text-[#F3661c]">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" class="hover:text-[#F3661c]">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="hover:text-[#F3661c]">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+
+        <!-- Policies -->
+        <div
+          class="flex flex-row lg:flex-row text-center gap-2 lg:gap-4 font-poppins"
+        >
+          <a href="#" class="hover:underline">Privacy Policy</a>
+          <span class="px-[5px]">•</span>
+          <a href="#" class="hover:underline">Refund Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Include Swiper's JS and CSS files -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/swiper/swiper-bundle.min.css"
+    />
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".swiper", {
+        loop: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+          dynamicBullets: true,
+        },
+        breakpoints: {
+          0: {
+            slidesPerView: 1,
+            spaceBetween: 10,
+          },
+          478: {
+            slidesPerView: 1,
+            spaceBetween: 20,
+          },
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 30,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 40,
+            slidesPerGroup: 1,
+          },
+          1720: {
+            slidesPerView: 4,
+            spaceBetween: 50,
+          },
+        },
+
+        centeredSlides: true,
+        slideToClickedSlide: true,
+        effect: "slide",
+        watchOverflow: true,
+      });
+      function autoPrevSlide() {
+        swiper.slidePrev(); // Automatically trigger the previous slide
+      }
+
+      // Set interval to run autoPrevSlide every 3 seconds
+      setInterval(autoPrevSlide, 2000);
+
+      function toggleMenu() {
+        const navLinks = document.getElementById("navLinks");
+        const menuIcon = document.getElementById("menuIcon");
+
+        // Toggle visibility and alignment of the navigation links
+        if (navLinks.classList.contains("hidden")) {
+          navLinks.classList.remove("hidden");
+          navLinks.classList.add("flex", "flex-col", "items-center");
+          menuIcon.setAttribute("name", "close"); // Change icon to "close"
+        } else {
+          navLinks.classList.add("hidden");
+          menuIcon.setAttribute("name", "menu"); // Change icon to "menu"
+        }
+      }
+    </script>
+
+    <!-- Custom CSS for better styling -->
+    <style>
+      .swiper-button-prev,
+      .swiper-button-next {
+        color: #f3661c; /* Red color for navigation buttons */
+      }
+      .swiper-button-prev:hover {
+        color: #3b141c;
+      }
+      .swiper-button-next:hover {
+        color: #3b141c;
+      }
+
+      .swiper-pagination-bullet {
+        background-color: #f3661c;
+        width: 15px;
+        height: 15px;
+        opacity: 1;
+      }
+
+      /* To remove any extra spacing and center content */
+      .swiper-wrapper {
+        display: flex;
+        justify-content: center;
+      }
+
+      /* Adding padding to the slides for better responsiveness */
+      .swiper-slide {
+        display: flex;
+        justify-content: center;
+        padding: 0 10px;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+
+      @media screen and (max-width: 1024px) {
+        .swiper-slide {
+          padding: 0 20px; /* Slightly bigger padding for tablet screens */
+        }
+      }
+
+      @media screen and (max-width: 768px) {
+        .swiper-slide {
+          padding: 0 10px; /* Smaller padding for mobile screens */
+        }
+      }
+      @media screen and (max-width: 480px) {
+        .gallery-img {
+          width: 300px;
+          height: 200px;
+        }
+        #menu ul li img {
+          width: 200px;
+          height: 200px;
+        }
+        #menu .main-menu {
+          margin: 50px 20px;
+        }
+        #menu ul {
+          column-gap: 10px;
+          row-gap: 80px;
+        }
+      }
+    </style>
+  </body>
+</html>

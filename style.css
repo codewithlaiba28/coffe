@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.font-poppins{
+    font-family: poppins;
+}
+.font-minivers{
+    font-family:Miniver ;
+}
+
+.swiper-button-prev, .swiper-button-next {
+    color: #F3661c; /* Red color for navigation buttons */
+}
+
+.swiper-pagination-bullet {
+    background-color: #F3661c; /* Pink color for pagination dots */
+}
+
+/* To remove any extra spacing and center content */
+.swiper-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.swiper-slide {
+    margin-right: 0; /* Removes the space between slides */
+}
